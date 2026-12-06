@@ -1,0 +1,37 @@
+# Weekly GitHub Actions workflow for awesome-ai-cited-pages.
+name: Rebuild Public AI-Cited Directory
+
+on:
+  schedule:
+    - cron: '0 2 * * 1' # Mondays 02:00 UTC
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: rebuild-directory
+  cancel-in-progress: false
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run anti-leak unit tests
+        run: python3 -m unittest discover -s tests -p "test_*.py" -v
+
+      - name: Rebuild README, vertical pages, and Dofollow GitHub Pages HTML
+        run: |
+          if [ ! -f data/leaderboard-50.json ]; then
+            echo "::warning::data/leaderboard-50.json not present; skipping rebuild."
+            exit 0
+          fi
+          python3 scripts/build_public_directory.py --input data/leaderboard-50.json --out .
