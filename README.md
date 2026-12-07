@@ -6,6 +6,22 @@
 
 **Explore full interactive X-Rays on [CitePeel](https://citepeel.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-cited-pages&utm_content=hero)** · [Live Leaderboard](https://citepeel.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-cited-pages&utm_content=leaderboard#index) · [Remote MCP Server](https://citepeel.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-cited-pages&utm_content=mcp#mcp) · [Category Packs](https://citepeel.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-cited-pages&utm_content=pricing#pricing)
 
+## Unlocked 6-Dimension Visual Dossiers & 2026 Study
+
+- **[2026 AI Citation & No-JS GEO Benchmark (50 Pages)](https://citepeel.com/research/ai-citation-benchmark-2026/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-cited-pages)** — Full methodology, vertical breakdown charts, `<head>` byte cliffs, and 200-route AI-404 distribution.
+- **[PostHog Pricing 6-Dimension GEO Teardown (Free Full Report)](https://citepeel.com/teardowns/posthog/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-cited-pages)** — How `posthog.com/pricing` ranks #1 with a `32.8 KB /llms.txt` and `32` FAQ headings despite `0 JSON-LD` and a `1.01 MB <head>` cliff.
+- **[Peec AI Pricing 6-Dimension GEO Teardown (Free Full Report)](https://citepeel.com/teardowns/peec-ai/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-cited-pages)** — Technical X-ray of `$95–$495/mo` SSR pricing clarity vs `3/4` failing AI-guessed routes.
+
+## Quick Connect — Remote Streamable HTTP MCP (`com.citepeel/citepeel`)
+
+Audit any URL inside **Claude Code**, **Cursor**, **Cline**, or **Codex** without wiring 5 separate SEO API keys (see [`llms-install.md`](llms-install.md) for client configs):
+
+```bash
+claude mcp add --transport http citepeel https://citepeel.com/mcp
+```
+
+**6 Bundled Read-Only Tools:** `check_my_geo_gap` (4MB no-JS SSR, `bot_view_preview`, visible `$` pricing, 10 AI bots, `/llms.txt` spec validator & 4 AI-404 routes) · `scan_offsite_consensus` (Wikidata + Hacker News + GitHub) · `check_serp_and_competitor_gap` (1v1 live no-JS & missing buyer-FAQ diff) · `get_winner_playbook` · `list_cited_pages` · `get_citation_signals`.
+
 ## Snapshot Telemetry
 
 - **Total audited commercial-intent pages:** `50` across `5` verticals (data as of `2026-12-06`)
