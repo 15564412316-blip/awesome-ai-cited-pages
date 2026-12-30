@@ -22,6 +22,10 @@ claude mcp add --transport http citepeel https://citepeel.com/mcp
 
 **6 Bundled Read-Only Tools:** `check_my_geo_gap` (4MB no-JS SSR, `bot_view_preview`, visible `$` pricing, 10 AI bots, `/llms.txt` spec validator & 4 AI-404 routes) · `scan_offsite_consensus` (Wikidata + Hacker News + GitHub) · `check_serp_and_competitor_gap` (1v1 live no-JS & missing buyer-FAQ diff) · `get_winner_playbook` · `list_cited_pages` · `get_citation_signals`.
 
+## For SEO agencies
+
+[Weekly reporting worksheet](agency/weekly-report.md) · A two-row CSV and three worked examples show how a higher AI mention rate can hide a decline. Includes a client note and a checklist for the next reporting cycle.
+
 ## Snapshot Telemetry
 
 - **Total audited commercial-intent pages:** `50` across `5` verticals (data as of `2026-12-06`)
